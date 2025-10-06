@@ -1,0 +1,15 @@
+/home/mrbogdanovich/git/Dotnet_Works/WEEK1/Lab1/Lab1/bin/Debug/net9.0/Lab1
+/home/mrbogdanovich/git/Dotnet_Works/WEEK1/Lab1/Lab1/bin/Debug/net9.0/Lab1.deps.json
+/home/mrbogdanovich/git/Dotnet_Works/WEEK1/Lab1/Lab1/bin/Debug/net9.0/Lab1.runtimeconfig.json
+/home/mrbogdanovich/git/Dotnet_Works/WEEK1/Lab1/Lab1/bin/Debug/net9.0/Lab1.dll
+/home/mrbogdanovich/git/Dotnet_Works/WEEK1/Lab1/Lab1/bin/Debug/net9.0/Lab1.pdb
+/home/mrbogdanovich/git/Dotnet_Works/WEEK1/Lab1/Lab1/obj/Debug/net9.0/Lab1.GeneratedMSBuildEditorConfig.editorconfig
+/home/mrbogdanovich/git/Dotnet_Works/WEEK1/Lab1/Lab1/obj/Debug/net9.0/Lab1.AssemblyInfoInputs.cache
+/home/mrbogdanovich/git/Dotnet_Works/WEEK1/Lab1/Lab1/obj/Debug/net9.0/Lab1.AssemblyInfo.cs
+/home/mrbogdanovich/git/Dotnet_Works/WEEK1/Lab1/Lab1/obj/Debug/net9.0/Lab1.csproj.CoreCompileInputs.cache
+/home/mrbogdanovich/git/Dotnet_Works/WEEK1/Lab1/Lab1/obj/Debug/net9.0/Lab1.sourcelink.json
+/home/mrbogdanovich/git/Dotnet_Works/WEEK1/Lab1/Lab1/obj/Debug/net9.0/Lab1.dll
+/home/mrbogdanovich/git/Dotnet_Works/WEEK1/Lab1/Lab1/obj/Debug/net9.0/refint/Lab1.dll
+/home/mrbogdanovich/git/Dotnet_Works/WEEK1/Lab1/Lab1/obj/Debug/net9.0/Lab1.pdb
+/home/mrbogdanovich/git/Dotnet_Works/WEEK1/Lab1/Lab1/obj/Debug/net9.0/Lab1.genruntimeconfig.cache
+/home/mrbogdanovich/git/Dotnet_Works/WEEK1/Lab1/Lab1/obj/Debug/net9.0/ref/Lab1.dll
