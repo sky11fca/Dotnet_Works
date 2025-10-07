@@ -1,0 +1,15 @@
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/PatternMatching/bin/Debug/net9.0/PatternMatching
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/PatternMatching/bin/Debug/net9.0/PatternMatching.deps.json
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/PatternMatching/bin/Debug/net9.0/PatternMatching.runtimeconfig.json
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/PatternMatching/bin/Debug/net9.0/PatternMatching.dll
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/PatternMatching/bin/Debug/net9.0/PatternMatching.pdb
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/PatternMatching/obj/Debug/net9.0/PatternMatching.GeneratedMSBuildEditorConfig.editorconfig
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/PatternMatching/obj/Debug/net9.0/PatternMatching.AssemblyInfoInputs.cache
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/PatternMatching/obj/Debug/net9.0/PatternMatching.AssemblyInfo.cs
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/PatternMatching/obj/Debug/net9.0/PatternMatching.csproj.CoreCompileInputs.cache
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/PatternMatching/obj/Debug/net9.0/PatternMatching.sourcelink.json
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/PatternMatching/obj/Debug/net9.0/PatternMatching.dll
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/PatternMatching/obj/Debug/net9.0/refint/PatternMatching.dll
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/PatternMatching/obj/Debug/net9.0/PatternMatching.pdb
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/PatternMatching/obj/Debug/net9.0/PatternMatching.genruntimeconfig.cache
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/PatternMatching/obj/Debug/net9.0/ref/PatternMatching.dll

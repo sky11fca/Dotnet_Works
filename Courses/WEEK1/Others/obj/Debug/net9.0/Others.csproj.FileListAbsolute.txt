@@ -1,0 +1,15 @@
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/Others/bin/Debug/net9.0/Others
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/Others/bin/Debug/net9.0/Others.deps.json
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/Others/bin/Debug/net9.0/Others.runtimeconfig.json
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/Others/bin/Debug/net9.0/Others.dll
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/Others/bin/Debug/net9.0/Others.pdb
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/Others/obj/Debug/net9.0/Others.GeneratedMSBuildEditorConfig.editorconfig
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/Others/obj/Debug/net9.0/Others.AssemblyInfoInputs.cache
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/Others/obj/Debug/net9.0/Others.AssemblyInfo.cs
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/Others/obj/Debug/net9.0/Others.csproj.CoreCompileInputs.cache
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/Others/obj/Debug/net9.0/Others.sourcelink.json
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/Others/obj/Debug/net9.0/Others.dll
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/Others/obj/Debug/net9.0/refint/Others.dll
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/Others/obj/Debug/net9.0/Others.pdb
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/Others/obj/Debug/net9.0/Others.genruntimeconfig.cache
+/home/mrbogdanovich/git/Dotnet_Works/Courses/WEEK1/Others/obj/Debug/net9.0/ref/Others.dll
