@@ -3,13 +3,16 @@ using Microsoft.EntityFrameworkCore;
 
 namespace LAB2.Features.Books;
 
-public class GetAllBooksQuery(BookContext context) 
+public class GetAllBooksQuery(BookContext context, ILogger<GetAllBooksQuery> logger) 
 {
-    private readonly BookContext _context = context;
-    
+
+
     public async Task<IResult> ExecuteAsync()
     {
-        var books = await _context.Books.ToListAsync();
+        logger.LogInformation("Getting all books");
+        var books = await context.Books.ToListAsync();
+        logger.LogInformation("Books retrieved");
+        
         return Results.Ok(books);
     }
 }

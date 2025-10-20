@@ -2,20 +2,24 @@ using LAB2.Persistence;
 
 namespace LAB2.Features.Books;
 
-public class DeleteBookCommand(BookContext context)
+public class DeleteBookCommand(BookContext context, ILogger<DeleteBookCommand> logger)
 {
-    private readonly BookContext _context = context;
+
     
     public async Task<IResult> ExecuteAsync(DeleteBookRequest request)
     {
-        var book = await _context.Books.FindAsync(request.Id);
+        logger.LogInformation("Deleting book with id: {Id}", request.Id);
+        
+        var book = await context.Books.FindAsync(request.Id);
         if (book == null)
         {
             return Results.NotFound();
         }
-
-        _context.Books.Remove(book);
-        await _context.SaveChangesAsync();
+        
+        context.Books.Remove(book);
+        await context.SaveChangesAsync();
+        
+        logger.LogInformation("Book deleted");
         return Results.NoContent();
     }
 }

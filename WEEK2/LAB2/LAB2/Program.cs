@@ -4,6 +4,7 @@ using LAB2.Persistence;
 using LAB2.Validators;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.OpenApi.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -21,7 +22,26 @@ builder.Services.AddScoped<GetAllBooksQuery>();
 builder.Services.AddScoped<GetBookByIdQuery>();
 builder.Services.AddScoped<DeleteBookCommand>();
 
+
 builder.Services.AddValidatorsFromAssemblyContaining<CreateBookValidator>();
+
+builder.Services.AddSwaggerGen(c =>
+{
+    c.SwaggerDoc(
+        "v1",
+        new OpenApiInfo()
+        {
+            Title = "Book Management API",
+            Version = "v1",
+            Description = "Book management API using ASP.NET Core",
+            Contact = new OpenApiContact
+            {
+                Name = "Your Name",
+                Email = "bobby@example.ro"
+            }
+        });
+});
+
 
 var app = builder.Build();
 
@@ -34,6 +54,14 @@ using (var scope = app.Services.CreateScope())
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
+    app.UseSwagger();
+    app.UseSwaggerUI(c =>
+    {
+        c.SwaggerEndpoint("/swagger/v1/swagger.json", "Book Management API v1");
+        c.RoutePrefix = string.Empty;
+        c.DisplayRequestDuration();
+    });
+    
     app.MapOpenApi();
 }
 

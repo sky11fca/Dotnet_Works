@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "algvw05kq/I=",
+  "success": true,
+  "projectFilePath": "/home/mrbogdanovich/git/Dotnet_Works/WEEK3/BookManagement/BookManagement/BookManagement.csproj",
+  "expectedPackageFiles": [
+    "/home/mrbogdanovich/.nuget/packages/microsoft.aspnetcore.openapi/9.0.9/microsoft.aspnetcore.openapi.9.0.9.nupkg.sha512",
+    "/home/mrbogdanovich/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
