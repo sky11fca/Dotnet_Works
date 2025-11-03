@@ -1,11 +1,39 @@
 {
   "version": 2,
-  "dgSpecHash": "algvw05kq/I=",
+  "dgSpecHash": "BuRHUCFTrog=",
   "success": true,
   "projectFilePath": "/home/mrbogdanovich/git/Dotnet_Works/WEEK3/BookManagement/BookManagement/BookManagement.csproj",
   "expectedPackageFiles": [
+    "/home/mrbogdanovich/.nuget/packages/automapper/15.0.1/automapper.15.0.1.nupkg.sha512",
     "/home/mrbogdanovich/.nuget/packages/microsoft.aspnetcore.openapi/9.0.9/microsoft.aspnetcore.openapi.9.0.9.nupkg.sha512",
-    "/home/mrbogdanovich/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+    "/home/mrbogdanovich/.nuget/packages/microsoft.extensions.dependencyinjection/8.0.0/microsoft.extensions.dependencyinjection.8.0.0.nupkg.sha512",
+    "/home/mrbogdanovich/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "/home/mrbogdanovich/.nuget/packages/microsoft.extensions.logging/8.0.0/microsoft.extensions.logging.8.0.0.nupkg.sha512",
+    "/home/mrbogdanovich/.nuget/packages/microsoft.extensions.logging.abstractions/8.0.0/microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "/home/mrbogdanovich/.nuget/packages/microsoft.extensions.options/8.0.0/microsoft.extensions.options.8.0.0.nupkg.sha512",
+    "/home/mrbogdanovich/.nuget/packages/microsoft.extensions.primitives/8.0.0/microsoft.extensions.primitives.8.0.0.nupkg.sha512",
+    "/home/mrbogdanovich/.nuget/packages/microsoft.identitymodel.abstractions/8.0.1/microsoft.identitymodel.abstractions.8.0.1.nupkg.sha512",
+    "/home/mrbogdanovich/.nuget/packages/microsoft.identitymodel.jsonwebtokens/8.0.1/microsoft.identitymodel.jsonwebtokens.8.0.1.nupkg.sha512",
+    "/home/mrbogdanovich/.nuget/packages/microsoft.identitymodel.logging/8.0.1/microsoft.identitymodel.logging.8.0.1.nupkg.sha512",
+    "/home/mrbogdanovich/.nuget/packages/microsoft.identitymodel.tokens/8.0.1/microsoft.identitymodel.tokens.8.0.1.nupkg.sha512",
+    "/home/mrbogdanovich/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512",
+    "/home/mrbogdanovich/.nuget/packages/miniprofiler/4.5.4/miniprofiler.4.5.4.nupkg.sha512",
+    "/home/mrbogdanovich/.nuget/packages/miniprofiler.aspnetcore/4.5.4/miniprofiler.aspnetcore.4.5.4.nupkg.sha512",
+    "/home/mrbogdanovich/.nuget/packages/miniprofiler.aspnetcore.mvc/4.5.4/miniprofiler.aspnetcore.mvc.4.5.4.nupkg.sha512",
+    "/home/mrbogdanovich/.nuget/packages/miniprofiler.shared/4.5.4/miniprofiler.shared.4.5.4.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "Package 'MiniProfiler 4.5.4' was restored using '.NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1' instead of the project target framework 'net9.0'. This package may not be fully compatible with your project.",
+      "projectPath": "/home/mrbogdanovich/git/Dotnet_Works/WEEK3/BookManagement/BookManagement/BookManagement.csproj",
+      "warningLevel": 1,
+      "filePath": "/home/mrbogdanovich/git/Dotnet_Works/WEEK3/BookManagement/BookManagement/BookManagement.csproj",
+      "libraryId": "MiniProfiler",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    }
+  ]
 }
